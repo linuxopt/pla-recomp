@@ -1,5 +1,8 @@
 # PL:A Recomp — Pokémon Legends: Arceus for Linux, as an AppImage
 
+[![Listed on Decomp Buddy](https://decompbuddy.com/badge.svg)](https://decompbuddy.com/games/pok-mon-legends-arceus-pl-a-recomp-nintendo-switch)
+[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/2688-pokemon-legends-arceus/)
+
 A native Linux PC port of **Pokémon Legends: Arceus** (update 1.1.1), packaged as a single AppImage. It's built from
 [LZ&A Recomp](https://gitlab.com/mr.wifi1143/LZA-Recomp) by MrWifi, a **static recompilation**: the game's own code is
 translated and compiled for your PC, from **your own** game files, on your PC. Not an emulator.
@@ -242,5 +245,3 @@ thread gives no license for the codes: ask its maintainer before distributing th
 [LZ&A Recomp](https://gitlab.com/mr.wifi1143/LZA-Recomp) by MrWifi, built on letsgo-recomp (raulzrrs) and LAS Recomp
 (Peiikai), MIT licensed. Cheats: the GBAtemp thread's maintainer OblivionReign and its contributors (see
 `cheats/CREDITS.txt`). Japanese letters: Noto Sans JP (Google / Adobe, SIL Open Font License 1.1). Every bundled component's license is in the AppImage's `licenses/` folder.
-
-[![Listed on Decomp Buddy](https://decompbuddy.com/badge.svg)](https://decompbuddy.com/games/pok-mon-legends-arceus-pl-a-recomp-nintendo-switch)
